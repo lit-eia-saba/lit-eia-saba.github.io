@@ -1511,13 +1511,13 @@ function add_closeMessage(tdElemt, withSurvey) {
   nationalLink.target = 'blank';
 
   if (isEnglish) {
-    message.innerText = "If you require more assistance, please open a ticket with the  ";
-    nationalLink.href = 'https://iservice.prv/eng/imit/nsd/index.shtml';
-    nationalLink.textContent = 'National Service Desk';
+    message.innerText = "If you require more assistance, please open a case in  ";
+    nationalLink.href = 'https://masge-myems-peoplesoft.service.gc.ca/psp/rhprod/?cmd=login&languageCd=ENG&';
+    nationalLink.textContent = 'MyESDC HR';
   } else {
-    message.innerText = "Si vous avez besoin d'assistance supplémentaire, veuillez ouvrir un billet auprès de ";
-    nationalLink.href = 'https://iservice.prv/fra/giti/isn/index.shtml';
-    nationalLink.textContent = 'InfoService national';
+    message.innerText = "Si vous avez besoin d'assistance supplémentaire, veuillez ouvrir un cas dans ";
+    nationalLink.href = 'https://masge-myems-peoplesoft.service.gc.ca/psp/rhprod/?cmd=login&languageCd=CFR&';
+    nationalLink.textContent = 'MonEDSC RH';
   }
 
   message.appendChild(nationalLink);
